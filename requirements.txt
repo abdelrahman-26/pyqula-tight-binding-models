@@ -1,0 +1,4 @@
+numpy
+matplotlib
+jupyter
+pyqula==0.0.97
